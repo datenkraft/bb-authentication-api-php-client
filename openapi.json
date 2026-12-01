@@ -2,8 +2,8 @@
     "openapi": "3.0.0",
     "info": {
         "title": "Backbone Authentication API",
-        "description": "\n- alpha: Currently developed API version. Subject to major changes.\n- beta: A semi-stable early access version. New features can be added. Breaking changes are possible.\n- stable: The API is recommended for use in production.\n\n[Changelog](https:\/\/authentication-api.steve.niceshops.com\/v1\/docs\/changelog.html)\n\nAll data is transferred in UTF-8 encoding.\\\nThe API uses stateless HTTP. No cookies have to be kept.\\\nAuthentication via OAuth2 client credentials flow.\n\n[Privacy Policy](https:\/\/www.niceshops.com\/en\/dienstleistungen\/data-privacy-policy)\n\n[Backbone Authentication API PHP client @Packagist](https:\/\/packagist.org\/packages\/datenkraft\/bb-authentication-api-php-client)",
-        "version": "v1.beta"
+        "description": "\n- alpha: Currently developed API version. Subject to major changes.\n- beta: A semi-stable early access version. New features can be added. Breaking changes are possible.\n- stable: The API is recommended for use in production.\n- deprecated: Superseded by a newer version. Still supported, but not recommended for new integrations.\n\n[Changelog](https:\/\/authentication-api.steve.niceshops.com\/v1\/docs\/changelog.html)\n\nAll data is transferred in UTF-8 encoding.\\\nThe API uses stateless HTTP. No cookies have to be kept.\\\nAuthentication via OAuth2 client credentials flow.\n\n[Privacy Policy](https:\/\/www.niceshops.com\/en\/dienstleistungen\/data-privacy-policy)\n\n[Backbone Authentication API PHP client @Packagist](https:\/\/packagist.org\/packages\/datenkraft\/bb-authentication-api-php-client)",
+        "version": "v1.stable"
     },
     "servers": [
         {
@@ -1420,7 +1420,7 @@
                         }
                     },
                     "401": {
-                        "description": "Unauthorized\n\nError codes:\n- AUTHORIZATION_MISSING: No valid authentication information was given.\n- TRADE_IN_TOKEN_NOT_PARSABLE: The given token could not be parsed.\n- TRADE_IN_TOKEN_INVALID: The given token is invalid.\n- TRADE_IN_TOKEN_EMAIL_MISSING: The given token is missing the mail address.\n- TRADE_IN_TOKEN_IDENTITY_NOT_FOUND: The mail address given in the token could not be found.\n- TRADE_IN_TOKEN_IDENTITY_NOT_FOUND: The mail address given in the token could not be found.",
+                        "description": "Unauthorized\n\nError codes:\n- AUTHORIZATION_MISSING: No valid authentication information was given.\n- TRADE_IN_TOKEN_NOT_PARSABLE: The given token could not be parsed.\n- TRADE_IN_TOKEN_INVALID: The given token is invalid.\n- TRADE_IN_TOKEN_EMAIL_MISSING: The given token is missing the mail address.\n- TRADE_IN_TOKEN_EMAIL_NOT_VERIFIED: The mail address given in the token is not verified.\n- TRADE_IN_TOKEN_IDENTITY_NOT_FOUND: The mail address given in the token could not be found.\n- TRADE_IN_TOKEN_IDENTITY_NOT_FOUND: The mail address given in the token could not be found.",
                         "content": {
                             "application/json": {
                                 "schema": {
